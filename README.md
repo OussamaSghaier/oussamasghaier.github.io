@@ -24,6 +24,10 @@ name as `Sghaier, Oussama Ben`: change it to `Ben Sghaier, Oussama`.
 **Social links:** a link with an empty `"url"` is hidden. Supported platforms: `github`,
 `linkedin`, `scholar`, `orcid`, `x`, `bluesky`.
 
+**Email:** written in two parts, `"email": { "user": "name", "domain": "example.com" }`, so the
+full address appears nowhere on the site and spam bots cannot collect it. Visitors see
+`name [at] example [dot] com`, and email links build the real address only when clicked.
+
 **Updating the CV:** replace `assets/curriculum_vitae.pdf`, keeping the same file name.
 
 ## Previewing locally

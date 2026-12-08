@@ -16,7 +16,7 @@ async function renderProfile() {
 
         document.getElementById('hero-actions').innerHTML = `
             ${p.cv ? `<a class="btn-x" href="${esc(p.cv)}" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i>Download CV</a>` : ''}
-            ${p.email ? `<a class="btn-x ghost" href="mailto:${esc(p.email)}"><i class="fa-solid fa-envelope"></i>Get in touch</a>` : ''}
+            ${Site.emailAddress(p.email) ? Site.emailLink('btn-x ghost', '<i class="fa-solid fa-envelope"></i>Get in touch') : ''}
             ${Site.socialLinks(p.socialLinks)}`;
 
         const img = document.querySelector('#hero-photo img');
@@ -41,6 +41,14 @@ async function renderNews() {
         // News items may contain simple HTML such as <em> or <a>; they come from your own config file.
         list.innerHTML = news.map(item => `
             <li><span class="date">${esc(item.date)}</span><span>${item.content}</span></li>`).join('');
+        // Fade the bottom edge while there are more items below the fold.
+        const updateFade = () => list.classList.toggle('has-more',
+            list.scrollTop + list.clientHeight < list.scrollHeight - 4);
+        list.addEventListener('scroll', updateFade, { passive: true });
+        window.addEventListener('resize', updateFade);
+        updateFade();
+        list.tabIndex = 0; // let keyboard users scroll the list
+        list.setAttribute('aria-label', 'News');
     } catch (error) {
         console.error('Error loading news:', error);
         Site.showError(list, 'news');

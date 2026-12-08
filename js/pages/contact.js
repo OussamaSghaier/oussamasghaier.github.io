@@ -16,7 +16,8 @@
             <div class="col-lg-6 fade-in">
                 <div class="panel h-100">
                     <h2 class="section-title">Get in touch</h2>
-                    ${p.email ? row('fa-solid fa-envelope', 'email', `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>`) : ''}
+                    ${Site.emailAddress(p.email) ? row('fa-solid fa-envelope', 'email',
+                        Site.emailLink('', esc(Site.emailDisplay(p.email)))) : ''}
                     ${p.affiliation ? row('fa-solid fa-flask', 'lab', esc(p.affiliation)) : ''}
                     ${p.location ? row('fa-solid fa-location-dot', 'location', esc(p.location)) : ''}
                     ${p.cv ? row('fa-solid fa-file-arrow-down', 'curriculum vitae', `<a href="${esc(p.cv)}" target="_blank" rel="noopener">Download CV (PDF)</a>`) : ''}
@@ -30,6 +31,7 @@
                             `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url.replace(/^https?:\/\/(www\.)?/, ''))}</a>`)).join('')}
                 </div>
             </div>`;
+
     } catch (error) {
         console.error('Error loading contact:', error);
         Site.showError(container, 'contact information');

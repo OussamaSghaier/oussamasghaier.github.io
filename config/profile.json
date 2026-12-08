@@ -16,7 +16,7 @@
     ],
     "profileImage": "assets/images/profile.png",
     "cv": "assets/curriculum_vitae.pdf",
-    "email": "obensgha@uottawa.ca",
+    "email": { "user": "obensgha", "domain": "uottawa.ca" },
     "location": "University of Ottawa, Ottawa, ON, Canada",
     "socialLinks": [
         {

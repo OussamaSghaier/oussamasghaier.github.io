@@ -52,6 +52,29 @@ const Site = (() => {
             .join('');
     }
 
+    // ------------------------------------------------------------ email
+    // profile.json stores the email as { user, domain } so the full address never
+    // appears in any file or in the page. Links marked .js-email build it only when
+    // a visitor clicks them; spam bots that scrape pages for addresses find nothing.
+    const emailAddress = email =>
+        email && email.user && email.domain ? `${email.user}@${email.domain}` : '';
+
+    // What visitors read: "name [at] example [dot] com"
+    const emailDisplay = email => email && email.user && email.domain
+        ? `${email.user} [at] ${email.domain.replace(/\./g, ' [dot] ')}` : '';
+
+    function emailLink(className, inner, attrs = '') {
+        return `<a class="${className} js-email" href="contact.html" ${attrs}>${inner}</a>`;
+    }
+
+    document.addEventListener('click', async event => {
+        const link = event.target.closest('.js-email');
+        if (!link) return;
+        event.preventDefault();
+        const address = emailAddress((await profile).email);
+        if (address) window.location.href = `mailto:${address}`;
+    });
+
     function showError(container, what) {
         if (!container) return;
         container.innerHTML = `
@@ -122,7 +145,7 @@ const Site = (() => {
                     &copy; ${new Date().getFullYear()} ${esc(data.name)}
                 </div>
                 <div class="social">
-                    ${data.email ? `<a class="icon-btn" href="mailto:${esc(data.email)}" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>` : ''}
+                    ${emailAddress(data.email) ? emailLink('icon-btn', '<i class="fa-solid fa-envelope"></i>', 'title="Email" aria-label="Email"') : ''}
                     ${socialLinks(data.socialLinks)}
                 </div>
             </div>`;
@@ -151,5 +174,5 @@ const Site = (() => {
         }
     });
 
-    return { esc, json, profile, socialLinks, showError };
+    return { esc, json, profile, socialLinks, showError, emailAddress, emailDisplay, emailLink };
 })();
