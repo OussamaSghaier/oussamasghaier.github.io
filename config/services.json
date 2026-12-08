@@ -1,0 +1,93 @@
+{
+    "sections": [
+        {
+            "title": "Program Committee Member",
+            "icon": "fa-users-gear",
+            "entries": [
+                {
+                    "year": "2027",
+                    "items": [
+                        "IEEE/ACM Automated Software Engineering (ASE): Program Committee Member",
+                        "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA): Program Committee Member",
+                        "Mining Software Repositories (MSR): Mining Challenge, Program Committee Member"
+                    ]
+                },
+                {
+                    "year": "2026",
+                    "items": [
+                        "IEEE/ACM Automated Software Engineering (ASE): Program Committee Member",
+                        "ACM International Conference on the Foundations of Software Engineering (FSE): Tutorials and Technical Briefings, Program Committee Member",
+                        "Mining Software Repositories (MSR): Mining Challenge, Program Committee Member",
+                        "Mining Software Repositories (MSR): Junior Program Committee Member"
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Reviewer",
+            "icon": "fa-magnifying-glass",
+            "entries": [
+                {
+                    "year": "2026",
+                    "items": ["IEEE Software", "IEEE Computer", "Empirical Software Engineering (EMSE)"]
+                },
+                {
+                    "year": "2025",
+                    "items": [
+                        "Empirical Software Engineering (EMSE)",
+                        "Springer Automated Software Engineering journal",
+                        "IEEE Software",
+                        "IEEE/ACM International Conference on Software Engineering (ICSE)"
+                    ]
+                },
+                {
+                    "year": "2024",
+                    "items": ["IEEE Software", "IEEE Computer"]
+                },
+                {
+                    "year": "2022",
+                    "items": [
+                        "ACM/IEEE International Conference on Model-Driven Engineering Languages and Systems (MODELS)",
+                        "IEEE/ACM International Conference on Automated Software Engineering (ASE)"
+                    ]
+                },
+                {
+                    "year": "2021",
+                    "items": ["Genetic and Evolutionary Computation Conference (GECCO)"]
+                },
+                {
+                    "year": "2020",
+                    "items": ["ACM/IEEE International Conference on Model-Driven Engineering Languages and Systems (MODELS)"]
+                }
+            ]
+        },
+        {
+            "title": "Organizing Committee Member",
+            "icon": "fa-people-group",
+            "entries": [
+                {
+                    "year": "2024",
+                    "items": [
+                        "ACM International Conference on the Foundations of Software Engineering (FSE): Student Volunteer",
+                        "IEEE/ACM International Conference on Software Engineering (ICSE): Student Volunteer"
+                    ]
+                },
+                {
+                    "year": "2022",
+                    "items": ["ACM/IEEE International Conference on Model-Driven Engineering Languages and Systems (MODELS): Student Volunteer"]
+                },
+                {
+                    "year": "2021",
+                    "items": [
+                        "IEEE/ACM International Conference on Automated Software Engineering (ASE): Student Volunteer",
+                        "ACM/IEEE International Conference on Model-Driven Engineering Languages and Systems (MODELS): Student Volunteer"
+                    ]
+                },
+                {
+                    "year": "2020",
+                    "items": ["ACM/IEEE International Conference on Model-Driven Engineering Languages and Systems (MODELS): Student Volunteer"]
+                }
+            ]
+        }
+    ]
+}

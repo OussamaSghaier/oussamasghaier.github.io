@@ -1,0 +1,146 @@
+{
+    "education": [
+        {
+            "degree": "Ph.D., Computer Science",
+            "institution": "Université de Montréal",
+            "period": "01/2021 → 06/2025",
+            "location": "Montréal, QC, Canada",
+            "details": ["GPA: 4.15/4.3, with honors"],
+            "advisors": "Prof. Houari Sahraoui"
+        },
+        {
+            "degree": "M.Sc., Artificial Intelligence",
+            "institution": "Université de Montréal",
+            "period": "09/2019 → 12/2020",
+            "location": "Montréal, QC, Canada",
+            "details": ["GPA: 4.15/4.3, with honors"],
+            "advisors": "Prof. Houari Sahraoui"
+        },
+        {
+            "degree": "M.Sc., Information Processing",
+            "institution": "National School of Engineers of Tunis",
+            "period": "09/2018 → 08/2019",
+            "location": "Tunisia",
+            "details": [
+                "Dual degree: M.Sc. Computer Science, Paris Descartes University, Paris, France",
+                "GPA: 16.89/20, with honors (valedictorian)"
+            ],
+            "advisors": "Prof. Marouane Kessentini & Prof. Meriem Chater"
+        },
+        {
+            "degree": "Engineering Degree, Software Engineering",
+            "institution": "INSAT",
+            "period": "09/2014 → 08/2019",
+            "location": "Tunisia",
+            "details": ["GPA: 16.41/20, with honors (valedictorian)"],
+            "advisors": "Prof. Marouane Kessentini & Prof. Meriem Chater"
+        }
+    ],
+    "experience": [
+        {
+            "position": "Postdoctoral Researcher",
+            "organization": "Nanda Lab, University of Ottawa",
+            "period": "10/2026 → Present",
+            "location": "Ottawa, ON, Canada",
+            "description": [
+                "Supervisor: Prof. Lionel Briand",
+                "Research area: Agentic Quality Assurance, Security and Safety of Coding Agents"
+            ]
+        },
+        {
+            "position": "Postdoctoral Researcher",
+            "organization": "SAIL & MCIS research labs, Queen's University",
+            "period": "09/2025 → 08/2026",
+            "location": "Kingston, ON, Canada",
+            "description": [
+                "Supervisors: Prof. Ahmed E. Hassan & Prof. Bram Adams",
+                "Research area: Agentic Software Engineering"
+            ]
+        },
+        {
+            "position": "Research Assistant (Ph.D.)",
+            "organization": "GEODES research group, Université de Montréal",
+            "period": "01/2021 → 08/2025",
+            "location": "Montréal, QC, Canada",
+            "description": [
+                "Supervisor: Prof. Houari Sahraoui",
+                "Project: Assisting developers in code review using deep learning"
+            ]
+        },
+        {
+            "position": "Research Visitor (Ph.D.)",
+            "organization": "SEART research group, USI",
+            "period": "02/2024 → 05/2024",
+            "location": "Lugano, Switzerland",
+            "description": [
+                "Supervisors: Prof. Gabriele Bavota & Prof. Houari Sahraoui",
+                "Project: Automating code review activities using reinforcement learning"
+            ]
+        },
+        {
+            "position": "AI Consultant",
+            "organization": "National Bank of Canada (Mitacs Accelerate Program)",
+            "period": "06/2020 → 01/2021",
+            "location": "Montréal, QC, Canada",
+            "description": [
+                "Project: Build a cartography for potential improvements in the AI pipeline"
+            ]
+        },
+        {
+            "position": "Research Assistant (Master's)",
+            "organization": "GEODES research group, Université de Montréal",
+            "period": "09/2019 → 12/2020",
+            "location": "Montréal, QC, Canada",
+            "description": [
+                "Supervisor: Prof. Houari Sahraoui",
+                "Project: Metamodel refactoring using intelligent techniques"
+            ]
+        },
+        {
+            "position": "Research Intern",
+            "organization": "ISE Lab, University of Michigan",
+            "period": "01/2019 → 05/2019",
+            "location": "Michigan, USA",
+            "description": [
+                "Supervisor: Prof. Marouane Kessentini",
+                "Project: Intelligent refactorings documentation"
+            ]
+        },
+        {
+            "position": "Intern",
+            "organization": "Datarox",
+            "period": "06/2018 → 08/2018",
+            "location": "Tunisia",
+            "description": [
+                "Project: LabSat Chatbot: retrieve and analyze users' feedback"
+            ]
+        },
+        {
+            "position": "Research Project",
+            "organization": "INSAT",
+            "period": "01/2018 → 05/2018",
+            "location": "Tunisia",
+            "description": [
+                "Project: Big ETL architecture: combining BI and Big Data"
+            ]
+        },
+        {
+            "position": "Intern",
+            "organization": "Insight Scale",
+            "period": "06/2017 → 08/2017",
+            "location": "Tunisia",
+            "description": [
+                "Project: In-memory data management platform to support real-time advertising"
+            ]
+        },
+        {
+            "position": "Intern",
+            "organization": "Microsoft Research Center",
+            "period": "06/2016 → 09/2016",
+            "location": "Tunisia",
+            "description": [
+                "Project: A marketplace mobile app to post offers, requests, and auctions"
+            ]
+        }
+    ]
+}

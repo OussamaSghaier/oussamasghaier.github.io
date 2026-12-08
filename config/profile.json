@@ -1,0 +1,64 @@
+{
+    "name": "Oussama Ben Sghaier",
+    "credentials": "Ph.D.",
+    "title": "Postdoctoral Researcher",
+    "affiliation": "Nanda Lab, University of Ottawa",
+    "focus": [
+        "Agentic quality assurance",
+        "Security & safety of coding agents",
+        "Code review automation",
+        "Large language models for code"
+    ],
+    "bio": [
+        "I am a Postdoctoral Researcher at the Nanda Lab, University of Ottawa, working with Prof. Lionel Briand on agentic quality assurance: the security and safety of coding agents.",
+        "Before that, I was a postdoctoral researcher at the SAIL and MCIS research labs at Queen's University, working with Prof. Ahmed E. Hassan and Prof. Bram Adams on agentic software engineering.",
+        "I received my Ph.D. in Computer Science from Université de Montréal, supervised by Prof. Houari Sahraoui, where my research focused on assisting developers in code review using deep learning and large language models. My work received an ACM SIGSOFT Distinguished Paper Award at FSE 2024."
+    ],
+    "profileImage": "assets/images/profile.png",
+    "cv": "assets/curriculum_vitae.pdf",
+    "email": "obensgha@uottawa.ca",
+    "location": "University of Ottawa, Ottawa, ON, Canada",
+    "socialLinks": [
+        {
+            "platform": "github",
+            "label": "GitHub",
+            "url": "https://github.com/OussamaSghaier"
+        },
+        {
+            "platform": "linkedin",
+            "label": "LinkedIn",
+            "url": "https://www.linkedin.com/in/oussama-ben-sghaier"
+        },
+        {
+            "platform": "scholar",
+            "label": "Google Scholar",
+            "url": ""
+        }
+    ],
+    "researchInterests": [
+        "Agentic Quality Assurance",
+        "Security & Safety of Coding Agents",
+        "Code Review Automation",
+        "Large Language Models for Code",
+        "Software Maintenance",
+        "Software Quality"
+    ],
+    "languages": [
+        {
+            "name": "French",
+            "level": "fluent"
+        },
+        {
+            "name": "English",
+            "level": "fluent"
+        },
+        {
+            "name": "Arabic",
+            "level": "native"
+        },
+        {
+            "name": "Italian",
+            "level": "beginner"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "news": [
+        {
+            "date": "2027",
+            "content": "Serving on the program committees of <strong>ASE 2027</strong>, <strong>ISSTA 2027</strong>, and the <strong>MSR 2027 Mining Challenge</strong>."
+        },
+        {
+            "date": "2026",
+            "content": "Served on the program committees of ASE 2026, the FSE 2026 Tutorials and Technical Briefings track, the MSR 2026 Mining Challenge, and the MSR 2026 Junior PC."
+        },
+        {
+            "date": "Oct 2026",
+            "content": "Joined the Nanda Lab at the University of Ottawa as a Postdoctoral Researcher, working with Prof. Lionel Briand on the security and safety of coding agents."
+        },
+        {
+            "date": "Sep 2026",
+            "content": "Took part in the GEODES research group retreat at the Station de biologie des Laurentides (Université de Montréal)."
+        },
+        {
+            "date": "2026",
+            "content": "Our paper <em>Artificial or Just Artful? Do LLMs Bend the Rules in Programming?</em> was presented at JAWS, the Journal-Ahead Workshop (ICSE–TOSEM–TSE)."
+        },
+        {
+            "date": "2026",
+            "content": "Our paper <em>Balancing Usefulness and Naturalness: An LLM-based Curation Pipeline for Code Review Comments</em> was published in Empirical Software Engineering (EMSE)."
+        },
+        {
+            "date": "2026",
+            "content": "Our paper <em>Impact of an LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-Source User Study</em> was accepted in IEEE Transactions on Software Engineering (TSE)."
+        },
+        {
+            "date": "Sep 2025",
+            "content": "Started a postdoc at Queen's University (SAIL &amp; MCIS labs) with Prof. Ahmed E. Hassan and Prof. Bram Adams, working on agentic software engineering."
+        },
+        {
+            "date": "Jun 2025",
+            "content": "Completed my Ph.D. in Computer Science at Université de Montréal, supervised by Prof. Houari Sahraoui."
+        },
+        {
+            "date": "2025",
+            "content": "Two papers at MSR 2025: <em>Harnessing Large Language Models for Curated Code Reviews</em> and <em>Combining Large Language Models with Static Analyzers for Code Review Generation</em>."
+        },
+        {
+            "date": "2024",
+            "content": "Our FSE 2024 paper <em>Improving the Learning of Code Review Successive Tasks with Cross-Task Knowledge Distillation</em> received an <strong>ACM SIGSOFT Distinguished Paper Award</strong>."
+        }
+    ]
+}

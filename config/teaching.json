@@ -1,0 +1,53 @@
+{
+    "teaching": [
+        {
+            "term": "Fall 2024",
+            "role": "MOOC Designer",
+            "title": "Introduction théorique à l'intelligence artificielle",
+            "institution": "Université de Montréal",
+            "description": "Team member for the development of the MOOC, funded by Desjardins.",
+            "link": "https://studiumfc.umontreal.ca/enrol/index.php?id=64746"
+        },
+        {
+            "term": "Fall 2024",
+            "role": "Teaching Assistant",
+            "title": "Software Quality and Metrics (IFT 3913)",
+            "institution": "Université de Montréal"
+        },
+        {
+            "term": "Fall 2023",
+            "role": "Teaching Assistant",
+            "title": "Software Quality and Metrics (IFT 3913)",
+            "institution": "Université de Montréal"
+        },
+        {
+            "term": "Winter 2023",
+            "role": "Teaching Assistant",
+            "title": "Programming 2 (IFT 1025)",
+            "institution": "Université de Montréal"
+        },
+        {
+            "term": "Fall 2022",
+            "role": "Teaching Assistant",
+            "title": "Software Engineering (IFT 2255)",
+            "institution": "Université de Montréal"
+        }
+    ],
+    "talks": [
+        { "year": "2025", "title": "Harnessing LLMs for Curated Code Reviews", "venue": "Queen's University" },
+        { "year": "2025", "title": "On the use of language models to improve code review successive tasks", "venue": "Concordia University" },
+        { "year": "2025", "title": "Automatisation des tâches de revue de code avec la distillation de connaissances intertâches", "venue": "DIRO Research Day, Université de Montréal" },
+        { "year": "2024", "title": "Leveraging reward models to boost comment generation", "venue": "Università della Svizzera italiana, Switzerland" },
+        { "year": "2024", "title": "Improving code review successive tasks with cross-task knowledge distillation", "venue": "Software Engineering at Montreal (SEMTL)" },
+        { "year": "2024", "title": "Toward optimal psychological functioning in AI-driven SE tasks", "venue": "GEODES Research Day" },
+        { "year": "2024", "title": "A dive into continuous integration and GitHub Actions", "venue": "Invited talk in course IFT 3913" },
+        { "year": "2023", "title": "A multi-step learning approach to assist code review", "venue": "Software Engineering at Montreal (SEMTL)" },
+        { "year": "2022", "title": "Automation of code review successive tasks", "venue": "GEODES Research Day" },
+        { "year": "2021", "title": "Fighting evil is not enough when refactoring metamodels: promoting the good also matters", "venue": "GEODES, Université de Montréal" },
+        { "year": "2020", "title": "Towards using intelligent techniques to assist software specialists in their tasks", "venue": "National Bank of Canada" },
+        { "year": "2020", "title": "Metamodel refactoring using constraint solving", "venue": "Software Engineering at Montreal (SEMTL)" },
+        { "year": "2019", "title": "Recommending refactorings via commit message analysis", "venue": "ENIT, Tunisia" },
+        { "year": "2019", "title": "Recommending refactorings via commit message analysis", "venue": "INSAT, Tunisia" },
+        { "year": "2019", "title": "Interactive Refactoring Documentation Bot", "venue": "University of Michigan, USA" }
+    ]
+}
